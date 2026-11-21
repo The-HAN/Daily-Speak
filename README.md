@@ -1,5 +1,10 @@
 # Daily-Speak：考研口语每日练
 
+> [!WARNING]
+> **AI 生成的测试项目**
+>
+> 本项目由 AI 辅助生成，仅用于学习、演示和技术验证，不构成可直接用于生产环境的正式产品。使用或部署前请自行审查代码、配置、隐私与合规要求。
+
 Daily-Speak 是一个以“每日一问 + 录音回答 + 反馈复习”为核心的 Android 英语口语练习应用。当前面向主流 Android 手机；技术栈为 Kotlin、Jetpack Compose、Material 3、MVVM、Hilt、Room、DataStore、Retrofit/OkHttp 和 Kotlinx Serialization。
 
 ## 当前可运行能力
